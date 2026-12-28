@@ -538,7 +538,7 @@ function imageMap(e){
   return `<figure style="margin:0"><div class="imap-box"><img src="${imgUrl(e.image)}" alt="${esc(tx(e,"title"))}"><svg viewBox="0 0 ${e.mapW||2400} ${e.mapH||1700}" preserveAspectRatio="none">${hs}</svg><div class="imap-tip" hidden></div></div><figcaption class="map-note">${esc(t().imapNote)}</figcaption></figure>`;
 }
 function worldMap(){
-  const K=[["farongwest",235,300],["kardor",255,95],["eldamor",440,255],["mithloria",630,190],["aktilia",330,452],["alfeloria",112,488],["alfata",520,520],["ourania-politeia",640,420],["skiochora",722,206]];
+  const K=[["farongwest",235,300],["kardor",255,95],["silvareth",440,255],["mithloria",630,190],["aktilia",330,452],["alfeloria",112,488],["alfata",520,520],["ourania-politeia",640,420],["skiochora",722,206]];
   const mtn=(x,y,s)=>`<path class="mtn" d="M${x-s} ${y+s*.8}L${x} ${y-s*.8}L${x+s} ${y+s*.8}"/>`;
   const tree=(x,y)=>`<circle class="tree" cx="${x}" cy="${y}" r="5"/>`;
   let deco="";
@@ -556,7 +556,7 @@ function worldMap(){
     <path class="river" d="M262 106 C250 160 214 200 230 250 C246 300 300 330 318 380 C328 410 334 432 334 446"/>
     ${minor(250,186,"Άρνεθ","Arneth","end")}
     ${minor(660,214,"Μαυρολίμνη","Blacklake")}
-    ${minor(742,284,"Βουνά της Σκιάς","Shadow Mountains","middle")}
+    ${minor(742,284,"Βουνά της Σκουριάς","Rust Mountains","middle")}
     ${minor(60,380,"Θάλασσα των Θυελλών","Sea of Storms","start")}
     ${K.map(k=>label(...k)).join("")}
   </svg></div><figcaption class="map-note">${esc(t().mapNote)}</figcaption></figure>`;

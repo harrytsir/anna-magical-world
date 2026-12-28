@@ -143,8 +143,8 @@ add(f'<path d="{path(desert)}" fill="#e6bf8f" opacity=".75"/><path d="{path(dese
 def border(P):
     add(f'<path d="{smooth(wiggle(P))}" fill="none" stroke="{INK2}" stroke-width="1.8" stroke-dasharray="2 7" stroke-linecap="round" opacity=".8"/>')
 border([(140,420),(400,410),(700,420),(980,380),(1150,180),(1200,110)])           # Kardor south
-border([(990,1150),(1010,980),(960,800),(1010,600),(1000,420)])                     # Farongwest | Eldamor
-border([(1660,120),(1640,400),(1620,620),(1640,900),(1600,1150),(1560,1250)])     # Eldamor | Mithloria (west of Silver mts? Silver mts belong to the march)
+border([(990,1150),(1010,980),(960,800),(1010,600),(1000,420)])                     # Farongwest | Silvareth
+border([(1660,120),(1640,400),(1620,620),(1640,900),(1600,1150),(1560,1250)])     # Silvareth | Mithloria (west of Silver mts? Silver mts belong to the march)
 border([(1050,1235),(1150,1110),(1350,1080),(1550,1120),(1650,1160)])             # Aktilia north
 border([(455,1080),(300,1060),(140,1060)])                                         # desert | Farongwest
 border([(1700,1290),(1760,1150),(1980,1080),(2150,1120)])                          # Ourania
@@ -178,8 +178,8 @@ range_(1560, 720, 55, 170, 24, 26, 30)                            # Silver mts
 mountain(1560, 575, 40, dark=True)                                # Petrofteros peak
 range_(2050, 420, 80, 110, 14, 20, 30)                            # Mithloria E
 range_(1790, 760, 90, 60, 10, 18, 30)                             # Mithloria SW hills
-range_(1805, 905, 70, 45, 10, 20, 28)                             # Solitude mts (grey)
-range_(2190, 620, 45, 380, 44, 28, 26, dark=True)                 # Shadow mountains
+range_(1805, 905, 70, 45, 10, 20, 28)                             # North mts (grey)
+range_(2190, 620, 45, 380, 44, 28, 26, dark=True)                 # Rust mountains
 range_(905, 930, 80, 55, 13, 22, 26, red=True)                    # Pyrovouna
 range_(905, 650, 65, 70, 9, 17, 28)                               # Last Guard hills
 mountain(470, 960, 22); mountain(560, 955, 24)                    # Aetochori's two mountains
@@ -187,7 +187,7 @@ range_(1890, 1170, 150, 70, 20, 28, 34, snow=True)                # Ourania mts
 range_(2330, 380, 70, 200, 12, 18, 34, dark=True)                 # Skiochora ridges
 
 forest(1240, 520, 235, 305, 520, 8.5, 14, col='#97a462')
-forest(1240, 520, 200, 260, 90, 8, 22, col='#7f9150')           # Eldamor
+forest(1240, 520, 200, 260, 90, 8, 22, col='#7f9150')           # Silvareth
 forest(1085, 890, 115, 85, 55, 12, 18, dark=True)                 # Moonforest
 forest(1720, 640, 55, 85, 22, 11, 17, kind='fir', dark=True)      # Nyktofyllo
 forest(2010, 720, 70, 45, 22, 11, 17, kind='fir')                 # Wind forest
@@ -251,8 +251,8 @@ add(f'<path d="M628,300 a14,14 0 0 1 28,0 v8 h-28Z" fill="#2c2620" stroke="{INK}
 text(640, 145, 'ΚΑΡΝΤΟΡ', 46, ls=10)
 note(642, 332, ['η πόλη των νάνων μέσα στο βουνό', 'το βουνό που τραγουδά'], 14)
 text(660, 390, 'οι πηγές του Άρνεθ', 13, 'GFS Porson', fill='#4f6466')
-# Eldamor
-text(1250, 330, 'ΕΛΝΤΑΜΟΡ', 46, ls=10)
+# Silvareth
+text(1250, 330, 'ΣΙΛΒΑΡΕΘ', 46, ls=10)
 note(1250, 362, ['το απέραντο δάσος των ξωτικών'], 16)
 add(f'<g transform="translate(1255,505)"><path d="M0,0 v-30" stroke="{INK}" stroke-width="3"/><circle cx="0" cy="-44" r="24" fill="#e9e3a8" stroke="{INK}" stroke-width="1.6"/><circle cx="0" cy="-44" r="34" fill="#fff6c8" opacity=".45" filter="url(#blur8)"/></g>')
 text(1255, 528, 'η Ελφάνια', 17, weight='bold')
@@ -287,9 +287,9 @@ note(1712, 530, ['Νυκτόφυλλο', '(το δάσος που θυμάται
 town(1835, 640, 'Λευκόβρυση', 14, dy=18)
 note(2010, 668, ['Δάσος των Ανέμων'], 14)
 town(2060, 795, 'το χωριό των παππούδων', 14, dy=20)
-tower(1805, 900, 0.7); note(1805, 960, ['Βουνά της Μοναξιάς'], 14)
-# Shadow mountains & Skiochora
-text(2140, 640, 'ΒΟΥΝΑ ΤΗΣ ΣΚΙΑΣ', 22, ls=6, rot=-90, fill='#2b2422')
+tower(1805, 900, 0.7); note(1805, 960, ['Βουνά του Βοριά'], 14)
+# Rust mountains & Skiochora
+text(2140, 640, 'ΒΟΥΝΑ ΤΗΣ ΣΚΟΥΡΙΑΣ', 22, ls=6, rot=-90, fill='#2b2422')
 add(f'<path d="M2196,520 v34" stroke="#1d1d22" stroke-width="5"/><rect x="2186" y="556" width="20" height="16" rx="8" fill="#1d1916" stroke="{RED}" stroke-width="1.5"/>')
 note(2200, 595, ['η Πόρτα', 'στο Βουνό'], 13)
 for tx, ty in [(2305, 470), (2345, 690), (2290, 930)]:
