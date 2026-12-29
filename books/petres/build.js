@@ -4,7 +4,7 @@ const {Document, Packer, Paragraph, TextRun, AlignmentType, Header, Footer, Page
 const md = fs.readFileSync(process.argv[2], 'utf8');
 const toc = process.argv[3] ? JSON.parse(fs.readFileSync(process.argv[3],'utf8')) : null;
 const out = process.argv[4] || 'book.docx';
-const TITLE = 'Οι Πέτρες του Φάρονγουεστ';
+const TITLE = 'Οι Πέτρες του Φάρονμαρ';
 const F = 'Times New Roman';
 const BODY = 23; // 11.5pt
 
@@ -48,7 +48,7 @@ sections.push({properties:{page}, children:[
   new Paragraph({spacing:{before:3400}, children:[]}),
   new Paragraph({alignment:AlignmentType.CENTER, spacing:{after:300}, children:[new TextRun({text:'ΟΙ ΠΕΤΡΕΣ', font:F, size:52, characterSpacing:80})]}),
   new Paragraph({alignment:AlignmentType.CENTER, spacing:{after:300}, children:[new TextRun({text:'του', font:F, size:30, italics:true})]}),
-  new Paragraph({alignment:AlignmentType.CENTER, spacing:{after:900}, children:[new TextRun({text:'ΦΑΡΟΝΓΟΥΕΣΤ', font:F, size:52, characterSpacing:80})]}),
+  new Paragraph({alignment:AlignmentType.CENTER, spacing:{after:900}, children:[new TextRun({text:'ΦΑΡΟΝΜΑΡ', font:F, size:52, characterSpacing:80})]}),
   new Paragraph({alignment:AlignmentType.CENTER, children:[new TextRun({text:'~ ✦ ~', font:F, size:24})]}),
   new Paragraph({alignment:AlignmentType.CENTER, spacing:{before:900}, children:[new TextRun({text:'Μια ιστορία πριν από τις Ιστορίες της Άννας', font:F, size:24, italics:true})]}),
   new Paragraph({children:[new PageBreak()]}),

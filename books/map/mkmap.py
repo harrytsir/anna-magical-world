@@ -143,10 +143,10 @@ add(f'<path d="{path(desert)}" fill="#e6bf8f" opacity=".75"/><path d="{path(dese
 def border(P):
     add(f'<path d="{smooth(wiggle(P))}" fill="none" stroke="{INK2}" stroke-width="1.8" stroke-dasharray="2 7" stroke-linecap="round" opacity=".8"/>')
 border([(140,420),(400,410),(700,420),(980,380),(1150,180),(1200,110)])           # Kardor south
-border([(990,1150),(1010,980),(960,800),(1010,600),(1000,420)])                     # Farongwest | Silvareth
+border([(990,1150),(1010,980),(960,800),(1010,600),(1000,420)])                     # Faronmar | Silvareth
 border([(1660,120),(1640,400),(1620,620),(1640,900),(1600,1150),(1560,1250)])     # Silvareth | Mithloria (west of Silver mts? Silver mts belong to the march)
 border([(1050,1235),(1150,1110),(1350,1080),(1550,1120),(1650,1160)])             # Aktilia north
-border([(455,1080),(300,1060),(140,1060)])                                         # desert | Farongwest
+border([(455,1080),(300,1060),(140,1060)])                                         # desert | Faronmar
 border([(1700,1290),(1760,1150),(1980,1080),(2150,1120)])                          # Ourania
 
 # ---------- rivers ----------
@@ -237,13 +237,13 @@ add(f'<path d="{smooth(route)}" fill="none" stroke="{LAND}" stroke-width="7" str
 add(f'<path d="{smooth(route)}" fill="none" stroke="{RED}" stroke-width="3" stroke-dasharray="11 8" stroke-linecap="round"/>')
 
 # ---------- places ----------
-# Farongwest
+# Faronmar
 tower(708, 712, 1.25); town(690, 728, '', big=True)
 text(700, 766, 'Η Πόλη', 22, weight='bold')
 note(700, 788, ['επτά κύκλοι από άσπρη πέτρα', 'ο Πύργος & η Κρύπτη των Φυλάκων'], 14)
 town(515, 955, 'Αετοχώρι', 17, dy=24)
 town(900, 650, 'Η Τελευταία Φρουρά', 16, dy=-18)
-text(395, 640, 'ΦΑΡΟΝΓΟΥΕΣΤ', 50, ls=10)
+text(395, 640, 'ΦΑΡΟΝΜΑΡ', 50, ls=10)
 text(395, 678, 'το παλαιότερο βασίλειο · η πεδιάδα του Άρνεθ', 17, 'GFS Porson', fill=INK2)
 text(612, 560, 'Άρνεθ', 17, 'GFS Porson', style='italic', rot=-62, fill='#4f6466')
 # Kardor
@@ -354,5 +354,5 @@ add(f'<rect width="{W}" height="{H}" filter="url(#paper)" opacity=".9"/>')
 add(f'<rect width="{W}" height="{H}" fill="url(#vign)"/>')
 add(f'<rect x="10" y="10" width="{W-20}" height="{H-20}" fill="none" stroke="{INK}" stroke-width="5"/><rect x="22" y="22" width="{W-44}" height="{H-44}" fill="none" stroke="{INK}" stroke-width="1.5"/>')
 add('</svg>')
-open('/tmp/claude-0/-home-claude/a779f8b5-5410-586a-94ff-db2fef3b8cc0/scratchpad/map/map.svg', 'w', encoding='utf-8').write('\n'.join(out))
+open('/home/claude/map_new.svg', 'w', encoding='utf-8').write('\n'.join(out))
 print('ok', len(out))
